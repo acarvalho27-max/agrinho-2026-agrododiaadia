@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro do Dia a Dia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button id="a11y-btn" aria-label="Acessibilidade" aria-expanded="false">Acessibilidade</button>
+
+  <div id="a11y-panel" role="dialog" aria-label="Opções de acessibilidade">
+    <h3>Acessibilidade</h3>
+    <div class="opcao">
+      <span>Alto contraste</span>
+      <label class="interruptor">
+        <input type="checkbox" id="contraste" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+    <div class="opcao">
+      <span>Texto grande</span>
+      <label class="interruptor">
+        <input type="checkbox" id="grande" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+  </div>
+
+  <header>
+    <h1>Agro do Dia a Dia</h1>
+    <p>Como os produtos do campo chegam à mesa dos paranaenses.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Do campo à mesa</h2>
+      <p>Cada refeição que um paranaense faz tem, por trás, uma cadeia longa e invisível. O arroz, o feijão, o leite, o pão — tudo começa numa propriedade rural, muitas vezes a poucos quilômetros de distância.</p>
+      <p>O Paraná é um dos maiores produtores agrícolas do Brasil. São 229 mil propriedades familiares que cultivam, criam e colhem o que abastece feiras, mercados e restaurantes de todo o estado.</p>
+    </section>
+
+    <section>
+      <h2>O caminho do alimento</h2>
+      <ul>
+        <li><strong>Produção:</strong> o agricultor planta, cuida e colhe na propriedade rural.</li>
+        <li><strong>Beneficiamento:</strong> o produto é limpo, classificado e, muitas vezes, processado.</li>
+        <li><strong>Transporte:</strong> caminhões e veículos levam os alimentos até centros de distribuição.</li>
+        <li><strong>Comercialização:</strong> feiras, mercados, cooperativas e aplicativos vendem ao consumidor.</li>
+        <li><strong>Mesa:</strong> o alimento chega à casa do paranaense — geralmente em menos de 48 horas.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>O que o Paraná produz</h2>
+      <ul>
+        <li>O Paraná é o maior produtor de <strong>frango</strong> do Brasil.</li>
+        <li>É o segundo maior produtor de <strong>soja e grãos</strong> do país, atrás do Mato Grosso.</li>
+        <li>Produz cerca de <strong>13% do leite</strong> nacional, sendo o segundo maior produtor, atrás de Minas Gerais.</li>
+        <li>É o maior produtor nacional de <strong>feijão</strong> e se destaca também em trigo e cevada.</li>
+        <li>A agricultura familiar é responsável por <strong>70% dos alimentos</strong> que vão à mesa.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Feiras e mercados locais</h2>
+      <p>Comprar na feira do bairro ou direto do produtor é uma das formas mais eficientes de encurtar o caminho do alimento. O produto chega mais fresco, o dinheiro fica na comunidade e o agricultor recebe uma parte maior do valor.</p>
+      <p>No Paraná, programas como o PAA e o PNAE garantem que alimentos da agricultura familiar cheguem a escolas e entidades sociais — alimentando quem precisa e sustentando quem produz.</p>
+    </section>
+
+    <section>
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Quanto tempo leva para um alimento sair do campo e chegar ao mercado?</summary>
+        <p>Depende do produto e da distância, mas em média entre 24 e 72 horas para produtos frescos. Frutas e verduras de feiras locais podem chegar em menos de 24 horas após a colheita.</p>
+      </details>
+      <details>
+        <summary>O que é agricultura familiar?</summary>
+        <p>É a produção realizada em pequenas propriedades, com mão de obra predominantemente da própria família. No Paraná, representa 75% dos empreendimentos rurais e é a principal fonte de alimentos básicos como feijão, mandioca e hortaliças.</p>
+      </details>
+      <details>
+        <summary>Como posso comprar direto do produtor?</summary>
+        <p>Feiras livres, grupos de consumo, cestas por assinatura e plataformas online como o Direto do Campo são algumas das formas de comprar sem intermediários e apoiar o produtor local.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Agro do Dia a Dia — Dados: IBGE, EMBRAPA e IPARDES.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
